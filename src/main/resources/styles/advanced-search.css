@@ -1,0 +1,113 @@
+.advanced-search-root {
+    -fx-background-color: -app-background;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.advanced-search-shell {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-padding: 22px;
+}
+
+.advanced-search-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-heading-text;
+}
+
+.advanced-search-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: -app-muted-text;
+}
+
+.advanced-search-panel {
+    -fx-background-color: -app-surface-alt;
+    -fx-border-color: -app-border;
+    -fx-padding: 16px;
+}
+
+.advanced-search-section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-text-secondary;
+}
+
+.advanced-search-field-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-secondary-text;
+}
+
+.advanced-search-mode-hint {
+    -fx-background-color: -app-info-surface;
+    -fx-text-fill: -app-info-text;
+    -fx-font-size: 11px;
+    -fx-padding: 7px;
+}
+
+.advanced-search-input {
+    -fx-pref-height: 36px;
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-text-fill: -app-text;
+    -fx-prompt-text-fill: -app-subtle-text;
+    -fx-font-size: 12px;
+    -fx-padding: 0 9px;
+}
+
+.advanced-search-input:focused {
+    -fx-border-color: -app-primary-blue;
+}
+
+.advanced-search-secondary-button {
+    -fx-background-color: -app-secondary-button;
+    -fx-text-fill: -app-text;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 14px;
+    -fx-cursor: hand;
+}
+
+.advanced-search-secondary-button:hover {
+    -fx-background-color: -app-secondary-button-hover;
+}
+
+.advanced-search-message {
+    -fx-background-color: -app-error-surface;
+    -fx-text-fill: -app-error-text;
+    -fx-font-size: 11px;
+    -fx-padding: 7px;
+}
+
+.advanced-search-count {
+    -fx-background-color: -app-info-surface;
+    -fx-text-fill: -app-info-text;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 8px;
+}
+
+.advanced-search-results {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-padding: 4px;
+}
+
+.advanced-search-results .list-cell {
+    -fx-background-color: -app-surface;
+    -fx-border-color: transparent transparent -app-border transparent;
+    -fx-text-fill: -app-text;
+    -fx-font-size: 11px;
+    -fx-wrap-text: true;
+    -fx-padding: 10px 8px;
+}
+
+.advanced-search-results .list-cell:filled:selected {
+    -fx-background-color: -app-info-surface-hover;
+    -fx-text-fill: -app-info-text;
+}
+
+.advanced-search-placeholder {
+    -fx-text-fill: -app-muted-text;
+    -fx-font-size: 12px;
+    -fx-text-alignment: center;
+}
